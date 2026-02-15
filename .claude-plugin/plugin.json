@@ -1,0 +1,8 @@
+{
+  "name": "vanilla-rails",
+  "version": "1.0.0",
+  "description": "37signals/DHH architectural philosophy for vanilla Rails development. Provides skills for models, controllers, views, testing, and architecture review.",
+  "author": {
+    "name": "Bennett"
+  }
+}

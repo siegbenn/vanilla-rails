@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vanilla-rails",
+  "version": "1.0.0",
+  "description": "37signals/DHH architectural philosophy for vanilla Rails development. Provides skills for models, controllers, views, testing, and architecture review.",
+  "owner": {
+    "name": "Bennett"
+  },
+  "repository": "https://github.com/siegbenn/vanilla-rails",
+  "plugins": [
+    {
+      "name": "vanilla-rails",
+      "description": "37signals/DHH architectural philosophy for vanilla Rails development. Provides skills for models, controllers, views, testing, and architecture review.",
+      "source": "./",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}
